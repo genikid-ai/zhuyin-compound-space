@@ -14,8 +14,8 @@
       label: "🌱 學習模式",
       plainLabel: "學習模式",
       choiceCount: 1,
-      guideText: "看圖片，認識這個結合韻的語詞吧！",
-      matchBubble: "原來是這個語詞呀！🌟"
+      guideText: "生活裡還有哪些語詞，也藏著這個結合韻呢？",
+      matchBubble: "生活裡還有哪些語詞呢？💭"
     },
     practice: {
       key: "practice",
