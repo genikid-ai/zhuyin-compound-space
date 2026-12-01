@@ -329,6 +329,32 @@ body.font-kai button {
   letter-spacing: 0.5px;
 }
 
+/* 教學引導提示橫條（位置 A） */
+.teacher-tip-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: clamp(7px, 1vh, 10px) clamp(12px, 1.3vw, 16px);
+  border-radius: 14px;
+  background: linear-gradient(135deg, #FFFBEF 0%, #FFF3CD 100%);
+  border: 2px solid #F7D47A;
+  color: #6B4500;
+  font-size: clamp(13px, 1.12vw, 16px);
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.teacher-tip-icon {
+  font-size: clamp(16px, 1.4vw, 20px);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.teacher-tip-text strong {
+  color: #9A5B00;
+  font-weight: 900;
+}
+
 /* 三關卡模式卡片 */
 .mode-grid {
   display: grid;
