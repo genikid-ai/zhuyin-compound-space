@@ -1020,12 +1020,12 @@ body.font-kai button {
 .match-split-stage {
   flex: 1;
   width: 100%;
-  max-width: 1460px;
+  max-width: 1680px;
   margin: 0 auto;
   min-height: 0;
   display: grid;
-  grid-template-columns: clamp(270px, 28vw, 410px) minmax(0, 1fr);
-  gap: clamp(16px, 2.2vw, 34px);
+  grid-template-columns: clamp(250px, 24.5vw, 375px) minmax(0, 1fr);
+  gap: clamp(14px, 1.8vw, 28px);
   align-items: stretch;
 }
 
@@ -1225,14 +1225,14 @@ body.font-kai button {
   max-width: 820px;
 }
 
-/* 挑戰模式 3 張圖：適量縮小一點，一字排開清爽不擁擠 */
+/* 挑戰模式 3 張圖：善用右側空間放大清晰顯示，維持清爽一字排開 */
 .choices-grid.count-3 {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   align-content: center;
   justify-items: center;
-  gap: clamp(12px, 1.4vw, 22px);
-  max-width: 960px;
+  gap: clamp(10px, 1.3vw, 22px);
+  max-width: 1220px;
 }
 
 .choice-card {
@@ -1276,10 +1276,10 @@ body.font-kai button {
 }
 
 .choices-grid.count-3 .choice-card {
-  width: min(100%, 275px, 38vh);
+  width: min(100%, 360px, 50vh);
   aspect-ratio: 1 / 1;
-  border-radius: clamp(16px, 1.7vw, 24px);
-  padding: clamp(7px, 0.85vw, 11px);
+  border-radius: clamp(16px, 1.8vw, 26px);
+  padding: clamp(6px, 0.75vw, 10px);
   border-width: 4px;
 }
 
@@ -2110,17 +2110,17 @@ body.font-kai button {
     border-width: 4px;
   }
 
-  /* 3 張挑戰模式：適量縮小並呈現上 2 下 1 置中，一屏清爽好點 */
+  /* 3 張挑戰模式：放大並呈現上 2 下 1 置中，一屏清爽好點 */
   .choices-grid.count-3 {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
-    max-width: 420px;
+    max-width: 500px;
   }
 
   .choices-grid.count-3 .choice-card {
     width: 100%;
-    max-width: 185px;
+    max-width: 220px;
     height: auto;
     aspect-ratio: 1 / 1;
     border-radius: 18px;
@@ -2131,7 +2131,7 @@ body.font-kai button {
   .choices-grid.count-3 .choice-card:nth-child(3) {
     grid-column: 1 / -1;
     width: calc(50% - 5px);
-    max-width: 185px;
+    max-width: 220px;
     justify-self: center;
   }
 
