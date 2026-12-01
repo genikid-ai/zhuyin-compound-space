@@ -9,7 +9,7 @@
   <link rel="preload" as="image" href="assets/mascot-bunny.png" />
   <link rel="preload" as="image" href="assets/mascot-cat.png" />
   <link rel="preload" as="image" href="assets/mascot-alien.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=portal-btn-v1" />
 </head>
 <body class="font-sans">
   <!-- 全螢幕背景容器（自動等比縮放 16:9 舞台） -->
@@ -42,6 +42,16 @@
 
       <!-- ==================== 畫面一：首頁（設定與開始） ==================== -->
       <section id="screen-home" class="screen screen-home active" aria-label="首頁設定">
+        <!-- 左上返回整合首頁按鈕 -->
+        <a
+          class="util-btn home-portal-link"
+          href="https://genikid-ai.github.io/zhuyin-game-portal/"
+          title="回到語文闖關遊樂園首頁"
+        >
+          <span class="util-icon" aria-hidden="true">🎡</span>
+          <span class="util-label">遊樂園首頁</span>
+        </a>
+
         <!-- 右上工具列 -->
         <div class="top-utility-bar home-utility">
           <button id="btn-font-home" class="util-btn" type="button" title="切換字體（黑體 / 標楷體）">

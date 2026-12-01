@@ -198,6 +198,14 @@ body.font-kai button {
   z-index: 20;
 }
 
+.home-portal-link {
+  position: absolute;
+  top: clamp(10px, 1.8vh, 20px);
+  left: clamp(12px, 2vw, 26px);
+  z-index: 20;
+  text-decoration: none;
+}
+
 .util-btn {
   display: inline-flex;
   align-items: center;
