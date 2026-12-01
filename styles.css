@@ -1020,11 +1020,11 @@ body.font-kai button {
 .match-split-stage {
   flex: 1;
   width: 100%;
-  max-width: 1680px;
+  max-width: 1920px;
   margin: 0 auto;
   min-height: 0;
   display: grid;
-  grid-template-columns: clamp(250px, 24.5vw, 375px) minmax(0, 1fr);
+  grid-template-columns: clamp(250px, 23vw, 390px) minmax(0, 1fr);
   gap: clamp(14px, 1.8vw, 28px);
   align-items: stretch;
 }
@@ -1222,17 +1222,17 @@ body.font-kai button {
   align-content: center;
   justify-items: center;
   gap: clamp(16px, 2.2vw, 34px);
-  max-width: 820px;
+  max-width: 1080px;
 }
 
-/* 挑戰模式 3 張圖：善用右側空間放大清晰顯示，維持清爽一字排開 */
+/* 挑戰模式 3 張圖：充分展開善用左右與垂直空間，圖案與語詞超大清晰 */
 .choices-grid.count-3 {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   align-content: center;
   justify-items: center;
-  gap: clamp(10px, 1.3vw, 22px);
-  max-width: 1220px;
+  gap: clamp(12px, 1.5vw, 24px);
+  max-width: 100%;
 }
 
 .choice-card {
@@ -1264,22 +1264,24 @@ body.font-kai button {
 
 /* 寬螢幕（65 吋大白板 / 桌機 / 橫式平板）卡片自適應尺寸 */
 .choices-grid.count-1 .choice-card {
-  width: min(440px, 54vh, 100%);
-  height: min(440px, 54vh);
+  width: min(520px, 62vh, 100%);
+  height: min(520px, 62vh);
+  padding: 6px;
   border-color: #7BE8FF;
   box-shadow: 0 18px 46px rgba(7, 11, 44, 0.46), 0 0 36px rgba(90, 226, 255, 0.34);
 }
 
 .choices-grid.count-2 .choice-card {
-  width: min(100%, 370px, 48vh);
+  width: min(100%, 480px, 60vh);
   aspect-ratio: 1 / 1;
+  padding: 4px;
 }
 
 .choices-grid.count-3 .choice-card {
-  width: min(100%, 360px, 50vh);
+  width: min(100%, 460px, 60vh);
   aspect-ratio: 1 / 1;
-  border-radius: clamp(16px, 1.8vw, 26px);
-  padding: clamp(6px, 0.75vw, 10px);
+  border-radius: clamp(18px, 1.9vw, 28px);
+  padding: 4px;
   border-width: 4px;
 }
 
