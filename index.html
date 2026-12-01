@@ -247,40 +247,51 @@
             </div>
           </div>
 
-          <!-- ========== 階段二：出現圖片，認識語詞／找出正確圖案 ========== -->
+          <!-- ========== 階段二：左大結合韻 ＋ 右側圖片區（手機自動切換上下） ========== -->
           <div id="phase-match" class="phase-panel phase-match">
-            <!-- 上方結合韻提示列 -->
-            <div class="match-header-bar">
-              <div class="match-mascot-mini" id="match-mascot-mini">
-                <div class="mini-mascot-slot" id="match-mascot-svg"></div>
-                <div class="mini-bubble" id="match-bubble">找出正確的星球圖卡！✨</div>
+            <div class="match-split-stage">
+              <!-- 左欄：大張結合韻卡片 ＋ 太空夥伴陪讀 -->
+              <aside class="match-left-col">
+                <div class="match-rhyme-label">✨ 目前結合韻 ✨</div>
+                <button id="rhyme-ref-card" class="rhyme-ref-card" type="button" title="點一下放大看結合韻">
+                  <span class="card-spark tl">✦</span>
+                  <span class="card-spark tr">✦</span>
+                  <span class="card-spark bl">✦</span>
+                  <span class="card-spark br">✦</span>
+                  <span class="ref-img-wrap">
+                    <img id="rhyme-img-ref" class="ref-img" src="" alt="目前結合韻" decoding="async" />
+                  </span>
+                  <span class="ref-zoom-hint">🔍 放大</span>
+                </button>
+
+                <div class="match-mascot-mini" id="match-mascot-mini">
+                  <div class="mini-mascot-slot" id="match-mascot-svg"></div>
+                  <div class="mini-bubble" id="match-bubble">找出正確的星球圖卡！✨</div>
+                </div>
+              </aside>
+
+              <!-- 右欄：引導提示 ＋ 1 / 2 / 3 張圖片選項 ＋ 底部操作列 -->
+              <div class="match-right-col">
+                <div class="match-guide-bar">
+                  <div class="match-guide-pill" id="match-guide-pill">
+                    <span class="guide-dot"></span>
+                    <span id="match-guide-text">點一點，選出正確的圖案！</span>
+                  </div>
+                </div>
+
+                <!-- 圖片選項區（依關卡呈現 1 / 2 / 3 張圖片） -->
+                <div id="choices-grid" class="choices-grid" role="group" aria-label="圖片選項區"></div>
+
+                <!-- 底部操作列 -->
+                <div class="match-footer">
+                  <div id="match-status-hint" class="match-status-hint">✨ 仔細看圖案，點選和結合韻一樣的答案喔！</div>
+                  <button id="btn-next-question" class="ctrl-btn btn-next" type="button" hidden>
+                    <span class="ctrl-icon">⭐</span>
+                    <span id="btn-next-label" class="ctrl-main">太棒了！下一題</span>
+                    <span class="ctrl-arrow">▶</span>
+                  </button>
+                </div>
               </div>
-
-              <button id="rhyme-ref-card" class="rhyme-ref-card" type="button" title="點一下放大看結合韻">
-                <span class="ref-tag">結合韻</span>
-                <span class="ref-img-wrap">
-                  <img id="rhyme-img-ref" class="ref-img" src="" alt="目前結合韻" decoding="async" />
-                </span>
-                <span class="ref-zoom-hint">🔍 放大</span>
-              </button>
-
-              <div class="match-guide-pill" id="match-guide-pill">
-                <span class="guide-dot"></span>
-                <span id="match-guide-text">點一點，選出正確的圖案！</span>
-              </div>
-            </div>
-
-            <!-- 中央大圖卡互動區（依關卡呈現 1 / 2 / 3 張圖片） -->
-            <div id="choices-grid" class="choices-grid" role="group" aria-label="圖片選項區"></div>
-
-            <!-- 底部操作列 -->
-            <div class="match-footer">
-              <div id="match-status-hint" class="match-status-hint">✨ 仔細看圖案，點選和結合韻一樣的答案喔！</div>
-              <button id="btn-next-question" class="ctrl-btn btn-next" type="button" hidden>
-                <span class="ctrl-icon">⭐</span>
-                <span id="btn-next-label" class="ctrl-main">太棒了！下一題</span>
-                <span class="ctrl-arrow">▶</span>
-              </button>
             </div>
           </div>
 
