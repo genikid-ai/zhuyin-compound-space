@@ -118,8 +118,8 @@
             </div>
           </div>
 
-          <!-- 第二區：結合韻範圍 + 題數 -->
-          <div class="setting-row">
+          <!-- 第二區：結合韻範圍 + 題數（學習模式自動隱藏題數） -->
+          <div id="setting-row" class="setting-row is-learn-mode">
             <div class="setting-block scope-block">
               <div class="setting-heading">2. 選擇結合韻範圍</div>
               <div class="scope-grid" id="scope-options" role="radiogroup" aria-label="結合韻範圍">
@@ -142,7 +142,7 @@
               </div>
             </div>
 
-            <div class="setting-block count-block">
+            <div id="count-block" class="setting-block count-block" hidden>
               <div class="setting-heading">3. 選擇題數</div>
               <div class="pill-group" id="count-options" role="radiogroup" aria-label="題數選擇">
                 <button class="pill-btn selected" data-count="5" type="button" role="radio" aria-checked="true">⭐ 5 題</button>
