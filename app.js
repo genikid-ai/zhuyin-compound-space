@@ -203,6 +203,8 @@
     modeBtns: document.querySelectorAll("#mode-options .mode-card"),
     scopeBtns: document.querySelectorAll("#scope-options .scope-btn"),
     countBtns: document.querySelectorAll("#count-options .pill-btn"),
+    settingRow: document.getElementById("setting-row"),
+    countBlock: document.getElementById("count-block"),
     btnCount15: document.getElementById("btn-count-15"),
     btnCountAll: document.getElementById("btn-count-all"),
     btnStart: document.getElementById("btn-start"),
@@ -381,6 +383,11 @@
       btn.classList.toggle("selected", active);
       btn.setAttribute("aria-checked", String(active));
     });
+
+    // 學習模式不顯示「選擇題數」，改為該範圍全部卡片隨機出現
+    const isLearn = modeKey === "learn";
+    if (el.countBlock) el.countBlock.hidden = isLearn;
+    if (el.settingRow) el.settingRow.classList.toggle("is-learn-mode", isLearn);
   }
 
   function selectScope(scopeKey) {
@@ -509,7 +516,7 @@
     SoundFX.playReveal();
 
     const pool = shuffle(DATA.GROUPS[state.scope].items);
-    const targetCount = state.countChoice === "all"
+    const targetCount = (state.mode === "learn" || state.countChoice === "all")
       ? pool.length
       : Math.min(Number(state.countChoice), pool.length);
 
@@ -1050,6 +1057,7 @@
   /* ==================== 18. 初始啟動 ==================== */
   el.homeMascotLeft.innerHTML = renderMascot("astroBear");
   el.homeMascotRight.innerHTML = renderMascot("astroBunny");
+  selectMode(state.mode);
   updateCountOptions();
   syncCanvasSize();
 })();
