@@ -458,6 +458,15 @@ body.font-kai button {
   align-items: start;
 }
 
+/* 學習模式不顯示題數，結合韻範圍單欄平均展開 */
+.setting-row.is-learn-mode {
+  grid-template-columns: 1fr;
+}
+
+.count-block[hidden] {
+  display: none;
+}
+
 .scope-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
