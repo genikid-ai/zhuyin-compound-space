@@ -205,7 +205,6 @@
     countBtns: document.querySelectorAll("#count-options .pill-btn"),
     settingRow: document.getElementById("setting-row"),
     countBlock: document.getElementById("count-block"),
-    btnCount15: document.getElementById("btn-count-15"),
     btnCountAll: document.getElementById("btn-count-all"),
     btnStart: document.getElementById("btn-start"),
     homeMascotLeft: document.getElementById("home-mascot-left"),
@@ -366,14 +365,6 @@
   function updateCountOptions() {
     const poolSize = DATA.GROUPS[state.scope].items.length;
     el.btnCountAll.textContent = `全部（${poolSize} 題）`;
-
-    // 若範圍只有 10 題（如 ㄩ 組），隱藏 15 題避免困惑
-    const hide15 = poolSize <= 15;
-    el.btnCount15.hidden = hide15;
-
-    if (hide15 && state.countChoice === "15") {
-      selectCount("all");
-    }
   }
 
   function selectMode(modeKey) {
